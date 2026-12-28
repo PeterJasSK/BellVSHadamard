@@ -1,4 +1,4 @@
-# Error detection vs raw bits: Bell-pair and Hadamard QRNG on IBM Heron
+# Cost and output quality of Hadamard and Bell-pair quantum random number generators on IBM Heron processors
 
 Code, raw data and paper. July 2026 data: `qrng_output/FEZ`, `qrng_output/MARRAKESH`.
 
