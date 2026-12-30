@@ -1,0 +1,116 @@
+stream,template_index,passed,sequences,limit,uniformity_p,fails
+noise_fez_extracted,11,91,95,91.14,0.417019,proportion
+noise_fez_extracted,51,90,95,91.14,0.10389,proportion
+bell_fez_raw,1,40,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,2,74,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,3,78,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,5,69,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,6,93,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,7,92,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,9,71,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,10,95,100,96.02,0.000954,proportion
+bell_fez_raw,11,89,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,13,97,100,96.02,6e-06,uniformity
+bell_fez_raw,17,91,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,18,90,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,20,92,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,31,88,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,32,90,100,96.02,9.7e-05,proportion and uniformity
+bell_fez_raw,34,96,100,96.02,0.616305,proportion
+bell_fez_raw,37,96,100,96.02,0.678686,proportion
+bell_fez_raw,52,88,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,53,94,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,67,98,100,96.02,2.9e-05,uniformity
+bell_fez_raw,68,90,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,71,99,100,96.02,7e-05,uniformity
+bell_fez_raw,72,91,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,73,89,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,74,69,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,75,40,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,76,68,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,77,77,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,78,97,100,96.02,0.0,uniformity
+bell_fez_raw,79,94,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,81,77,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,82,91,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,83,93,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,85,93,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,89,94,100,96.02,6e-06,proportion and uniformity
+bell_fez_raw,91,96,100,96.02,0.062821,proportion
+bell_fez_raw,96,95,100,96.02,0.048716,proportion
+bell_fez_raw,97,77,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,98,87,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,99,87,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,100,90,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,102,96,100,96.02,0.002758,proportion
+bell_fez_raw,107,91,100,96.02,3.1e-05,proportion and uniformity
+bell_fez_raw,110,96,100,96.02,0.474986,proportion
+bell_fez_raw,119,95,100,96.02,0.010237,proportion
+bell_fez_raw,120,96,100,96.02,0.007694,proportion
+bell_fez_raw,136,96,100,96.02,0.00103,proportion
+bell_fez_raw,138,98,100,96.02,8.9e-05,uniformity
+bell_fez_raw,140,94,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,142,96,100,96.02,0.008266,proportion
+bell_fez_raw,144,93,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,146,91,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,147,91,100,96.02,0.0,proportion and uniformity
+bell_fez_raw,148,69,100,96.02,0.0,proportion and uniformity
+bell_fez_extracted,93,79,83,79.45,0.676097,proportion
+noise_marrakesh_raw,17,86,90,86.27,0.804337,proportion
+noise_marrakesh_raw,47,85,90,86.27,0.625552,proportion
+noise_marrakesh_raw,55,86,90,86.27,0.511916,proportion
+noise_marrakesh_raw,77,86,90,86.27,0.896187,proportion
+noise_marrakesh_raw,129,86,90,86.27,0.350485,proportion
+bell_marrakesh_raw,1,37,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_raw,2,70,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_raw,3,76,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_raw,4,90,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_raw,5,71,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_raw,6,90,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_raw,7,85,97,93.09,0.000914,proportion
+bell_marrakesh_raw,9,76,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_raw,10,91,97,93.09,2e-05,proportion and uniformity
+bell_marrakesh_raw,11,89,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_raw,13,93,97,93.09,1e-06,proportion and uniformity
+bell_marrakesh_raw,17,92,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_raw,18,92,97,93.09,0.000102,proportion
+bell_marrakesh_raw,20,93,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_raw,21,93,97,93.09,0.006715,proportion
+bell_marrakesh_raw,31,91,97,93.09,0.001084,proportion
+bell_marrakesh_raw,32,89,97,93.09,2e-06,proportion and uniformity
+bell_marrakesh_raw,52,93,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_raw,53,95,97,93.09,6e-06,uniformity
+bell_marrakesh_raw,64,96,97,93.09,2.9e-05,uniformity
+bell_marrakesh_raw,67,92,97,93.09,0.219646,proportion
+bell_marrakesh_raw,68,90,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_raw,72,89,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_raw,73,92,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_raw,74,75,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_raw,75,37,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_raw,76,76,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_raw,77,72,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_raw,78,92,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_raw,79,90,97,93.09,0.000323,proportion
+bell_marrakesh_raw,81,74,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_raw,82,92,97,93.09,0.000296,proportion
+bell_marrakesh_raw,83,93,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_raw,85,92,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_raw,89,91,97,93.09,0.000706,proportion
+bell_marrakesh_raw,97,73,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_raw,98,93,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_raw,99,92,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_raw,100,87,97,93.09,1e-06,proportion and uniformity
+bell_marrakesh_raw,102,90,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_raw,107,91,97,93.09,1.1e-05,proportion and uniformity
+bell_marrakesh_raw,119,91,97,93.09,1e-06,proportion and uniformity
+bell_marrakesh_raw,132,93,97,93.09,7.8e-05,proportion and uniformity
+bell_marrakesh_raw,140,90,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_raw,142,97,97,93.09,1.4e-05,uniformity
+bell_marrakesh_raw,144,91,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_raw,146,93,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_raw,147,93,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_raw,148,76,97,93.09,0.0,proportion and uniformity
+bell_marrakesh_extracted,31,79,83,79.45,0.109597,proportion
+bell_marrakesh_extracted,85,79,83,79.45,0.250878,proportion
+bell_marrakesh_extracted,115,79,83,79.45,0.676097,proportion
+bell_marrakesh_extracted,120,79,83,79.45,0.180322,proportion
