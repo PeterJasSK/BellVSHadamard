@@ -138,7 +138,9 @@ def tests(bits):
             "next_bit_verdict": nb["verdict"],
             "markov_excess": {o: v["accuracy"] - v["baseline"]
                               for o, v in mk["per_order"].items()},
-            "markov_verdict": mk["verdict"]}
+            "markov_verdict": mk["verdict"],
+            "transition_chi2": {o: q.transition_chi2(a[:q.MAX_MARKOV_BITS], o)
+                                for o in q.MARKOV_ORDERS}}
 
 
 def run_stream(key):

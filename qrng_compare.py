@@ -299,6 +299,7 @@ def next_bit_markov_test(bitstream, window_size=8, train_ratio=0.7):
     bal_acc = balanced_accuracy_score(y_test, preds)
     p_value = _binomial_test_greater(int(np.sum(preds == y_test)), len(y_test), p=0.5)
     return {"accuracy": float(acc), "balanced_accuracy": float(bal_acc),
+            "majority_baseline_accuracy": float(_majority_baseline(y_train, y_test)),
             "p_value_vs_0_5": float(p_value), "test_size": int(len(y_test))}
 # ===========================================================================
 # END embedded block
@@ -432,13 +433,17 @@ def strict_next_bit(arr):
     sample = arr[:MAX_ML_BITS]
     s = bits_to_str(sample)
     p1 = float(sample.mean()) if len(sample) else 0.5
-    baseline = max(p1, 1 - p1)                 # majority (bias-only) accuracy
+    baseline = max(p1, 1 - p1)                 # of the whole sample; not used for the test
     per = {}
     verdict = "PASS"
     worst_auc, min_p = 0.5, 1.0
     for w in ML_WINDOWS:
         try:
-            r = next_bit_test_crossval(s, window_size=w, n_splits=ML_SPLITS)["summary"]
+            cv = next_bit_test_crossval(s, window_size=w, n_splits=ML_SPLITS)
+            r, folds = cv["summary"], cv["folds"]
+            # Always guess the majority bit of the training part, scored on the same test bits.
+            baseline = (sum(f["majority_baseline_accuracy"] * f["test_size"] for f in folds)
+                        / sum(f["test_size"] for f in folds))
             acc = r["overall_accuracy"]
             n = r["overall_test_predictions"]
             correct = r["overall_correct_predictions"]
@@ -468,6 +473,22 @@ def strict_next_bit(arr):
             "folds": ML_SPLITS, "samples": len(s)}
 
 
+def transition_chi2(arr, order):
+    """Chi-square test that the next bit is independent of the previous `order` bits.
+    Table: 2^order histories x next bit. Degrees of freedom: 2^order - 1."""
+    from scipy.stats import chi2
+    b = np.asarray(arr, dtype=np.int64)
+    n = len(b) - order
+    code = np.zeros(n, dtype=np.int64)
+    for j in range(order + 1):
+        code = 2 * code + b[j:n + j]
+    table = np.bincount(code, minlength=2 ** (order + 1)).reshape(-1, 2).astype(float)
+    expected = table.sum(1, keepdims=True) * table.sum(0) / n
+    x = float(((table - expected) ** 2 / expected).sum())
+    df = 2 ** order - 1
+    return {"chi2": x, "df": df, "p_value": float(chi2.sf(x, df)), "n": n}
+
+
 def markov_multi(arr):
     """Bias-robust: dependency = accuracy significantly beats the majority baseline."""
     sample = arr[:MAX_MARKOV_BITS]
@@ -481,6 +502,7 @@ def markov_multi(arr):
         try:
             r = next_bit_markov_test(s, window_size=order)
             acc = r["accuracy"]; n = r["test_size"]; correct = round(acc * n)
+            baseline = r["majority_baseline_accuracy"]       # on the same test bits
             lo, hi = wilson_ci(correct, n)
             dependency = lo > baseline + MARKOV_MARGIN
             per[order] = {"accuracy": acc, "baseline": baseline, "acc_ci": (lo, hi),
@@ -787,7 +809,7 @@ def page_markov(pdf, streams):
     rows = []
     for s in streams:
         po = s["res"]["markov"]["per_order"]
-        base = s["res"]["markov"]["baseline"]
+        base = max((v.get("baseline", 0.0) for v in po.values()), default=0.0)
         accs = [f"{po.get(o, {}).get('accuracy', float('nan')):.4f}" for o in MARKOV_ORDERS]
         exc = [f"{(po.get(o, {}).get('accuracy', base) - base):.4f}" for o in MARKOV_ORDERS]
         rows.append([s["short"].replace("\n", " ")] + accs + [f"{base:.4f}"] + exc
